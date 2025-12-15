@@ -1,33 +1,139 @@
-body { font-family: system-ui, sans-serif; background: #f9fafb; color: #111; }
-
-header { background: #2563eb; color: #fff; padding: 1rem; }
-
-.post {
-
-  background: #fff;
-
-  border-radius: 10px;
-
-  box-shadow: 0 2px 5px rgba(0,0,0,.1);
-
-  margin: 1rem 0;
-
-  padding: 1rem;
-
+/* ===== Скидання стандартних стилів ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
+/* ===== Загальні стилі сторінки ===== */
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: #f5f7fb;
+  color: #111;
+}
+
+/* ===== Шапка сайту ===== */
+header {
+  background: #2563eb;
+  color: #fff;
+  padding: 1.2rem 2rem;
+}
+
+header h1 {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+/* ===== Панель керування (кнопки фільтрації та пошук) ===== */
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 1rem 2rem;
+}
+
+/* ===== Кнопки ===== */
+.btn {
+  background: #fff;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  padding: 0.45rem 0.9rem;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* Ефект при наведенні на кнопку */
+.btn:hover {
+  background: #eef2ff;
+}
+
+/* Активна кнопка (обрана категорія) */
+.btn[aria-pressed="true"] {
+  background: #2563eb;
+  color: #fff;
+  border-color: #2563eb;
+}
+
+/* ===== Поле пошуку ===== */
+.input {
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  padding: 0.45rem 0.9rem;
+  font-size: 0.95rem;
+  width: 220px;
+}
+
+/* ===== Лічильник статей ===== */
+.counter {
+  padding: 0 2rem;
+  font-size: 0.95rem;
+  color: #374151;
+}
+
+/* ===== Основний вміст ===== */
+main {
+  padding: 1.5rem 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* ===== Картка публікації ===== */
+.post {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  padding: 1.6rem 1.8rem;
+  margin-bottom: 1.5rem;
+}
+
+/* ===== Заголовок публікації ===== */
+.post h2 {
+  font-size: 1.6rem;
+  margin-bottom: 0.6rem;
+}
+
+/* ===== Мета-інформація (автор, дата, категорія) ===== */
+.meta {
+  font-size: 0.9rem;
+  color: #6b7280;
+  margin-bottom: 0.8rem;
+}
+
+/* ===== Текст публікації ===== */
+.post p {
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+/* ===== Теги публікації ===== */
+.tags {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+/* Окремий тег */
 .tags span {
-
   background: #e0e7ff;
+  color: #1e40af;
+  padding: 0.35rem 0.7rem;
+  border-radius: 10px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
 
-  color: #1e3a8a;
+/* ===== Адаптивність для мобільних пристроїв ===== */
+@media (max-width: 768px) {
+  .toolbar {
+    flex-wrap: wrap;
+  }
 
-  padding: 0.2rem 0.5rem;
+  .input {
+    width: 100%;
+  }
 
-  border-radius: 6px;
-
-  margin-right: 4px;
-
-  font-size: 0.85em;
-
+  main {
+    padding: 1rem;
+  }
 }
