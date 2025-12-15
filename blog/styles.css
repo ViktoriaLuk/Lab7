@@ -1,0 +1,33 @@
+body { font-family: system-ui, sans-serif; background: #f9fafb; color: #111; }
+
+header { background: #2563eb; color: #fff; padding: 1rem; }
+
+.post {
+
+  background: #fff;
+
+  border-radius: 10px;
+
+  box-shadow: 0 2px 5px rgba(0,0,0,.1);
+
+  margin: 1rem 0;
+
+  padding: 1rem;
+
+}
+
+.tags span {
+
+  background: #e0e7ff;
+
+  color: #1e3a8a;
+
+  padding: 0.2rem 0.5rem;
+
+  border-radius: 6px;
+
+  margin-right: 4px;
+
+  font-size: 0.85em;
+
+}
